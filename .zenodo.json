@@ -1,0 +1,25 @@
+{
+  "title": "Browser fingerprint consistency: an open measurement (v1.0)",
+  "upload_type": "dataset",
+  "description": "Eleven browser consistency checks run against 14 setups, 30 runs each (plain Chrome, a modelled foreign place, reference JavaScript overrides, canvas noise). Verdicts only, with code to reproduce. Study page: https://morphicbrowser.com/now/consistency-study",
+  "creators": [
+    {
+      "name": "Morphic Browser"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "browser fingerprinting",
+    "fingerprint consistency",
+    "WebRTC",
+    "time zone",
+    "canvas"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://morphicbrowser.com/now/consistency-study",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

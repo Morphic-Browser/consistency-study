@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this data or code, please cite it as below."
+title: "Browser fingerprint consistency: an open measurement"
+type: dataset
+authors:
+  - name: "Morphic Browser"
+    website: "https://morphicbrowser.com"
+version: "1.0"
+date-released: "2026-12-07"
+url: "https://morphicbrowser.com/now/consistency-study"
+license: CC-BY-4.0
+keywords:
+  - browser fingerprinting
+  - fingerprint consistency
+  - WebRTC
+  - time zone
+  - canvas
+  - measurement
+abstract: >-
+  Eleven browser consistency checks run against 14 setups, 30 runs each: plain Chrome with zoom and pixel-ratio
+  variants, a modelled foreign place, reference JavaScript overrides and canvas noise. Verdicts only, with code to
+  reproduce.

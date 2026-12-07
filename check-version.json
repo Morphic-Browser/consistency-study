@@ -1,0 +1,9 @@
+{
+ "tag": "check-v1.0",
+ "checks_script": "web/check.inc.js",
+ "sha256": "1a5ecc81d03bac6adfdcc7d8eb98c286146b797692a09f2f7b6d8555c2126050",
+ "recorded": "2026-12-07",
+ "note": "Recorded on the day /check was published, before the first production run. The zones table was corrected the same day, before that run: a time zone name that is a link to another zone now counts as that zone's clock in every country the clock belongs to (the control had flagged a neighbouring country's name for the same clock). A changed hash means a new tag.",
+ "zones_table": "web/api/check/zones.json",
+ "zones_sha256": "1402d1017e36538f74b466a889ecc6fe42c0bee2e371e770cbdaadfd69cf2557"
+}
