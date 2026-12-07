@@ -1,5 +1,7 @@
 # Browser fingerprint consistency: an open measurement
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24940228.svg)](https://doi.org/10.5281/zenodo.24940228)
+
 Code and data for the open study by **Morphic Browser** ([morphicbrowser.com](https://morphicbrowser.com)):
 **[How consistent are common browser fingerprint setups? An open measurement](https://morphicbrowser.com/now/consistency-study)**
 (Russian: [Насколько согласованы типовые конфигурации браузера](https://morphicbrowser.com/ru/now/issledovanie-soglasovannosti)).
@@ -38,3 +40,4 @@ A re-run is planned before 2027-02-20; it will be a new tagged release here and 
 Code: MIT (`LICENSE-code`). Data: CC BY 4.0 (`LICENSE-data`).
 Cite as: Morphic Browser (2026). *Browser fingerprint consistency: an open measurement* (v1.0).
 https://morphicbrowser.com/now/consistency-study — see `CITATION.cff`.
+DOI: [10.5281/zenodo.24940229](https://doi.org/10.5281/zenodo.24940229) (this version); all versions: [10.5281/zenodo.24940228](https://doi.org/10.5281/zenodo.24940228).

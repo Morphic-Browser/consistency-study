@@ -8,6 +8,11 @@ authors:
 version: "1.0"
 date-released: "2026-12-07"
 url: "https://morphicbrowser.com/now/consistency-study"
+doi: 10.5281/zenodo.24940229
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24940228
+    description: "Concept DOI: all versions"
 license: CC-BY-4.0
 keywords:
   - browser fingerprinting
